@@ -13,7 +13,7 @@ cask "qtpass" do
 
   postflight do
     system_command '/usr/bin/xattr',
-      args: ['-r', '-d', 'com.apple.quarantine', "#{appdir}/#{app}"]
+      args: ['-r', '-d', 'com.apple.quarantine', "#{appdir}/QtPass.app"]
   end
 
   zap trash: [
