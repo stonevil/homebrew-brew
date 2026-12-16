@@ -1,9 +1,9 @@
 cask "librewolf" do
   arch arm: "arm64", intel: "x86_64"
 
-	version "161.0.1,1"
-	sha256 arm:   "536fea565d9c1bf3438cd57b66e6326fa47f54961e40ce6cd4ac0247f4758b0a",
-         intel: "92093dfcf60323c522b350aa2b256cbfaa58af4948f3354f5b1e46d7a2f1e174"
+	version "162.0.1,1"
+	sha256 arm:   "c9318e4501b371585ca6f927acbb7ba6fd55d9168e25803929ddad0df52e51e1",
+         intel: "20f9d5c6b71100b03686108f778b37c17b8f6a844d4f58d52b58bf9d702ed727"
 
   url "https://dl.librewolf.net/librewolf/#{version.tr(",", "-")}/librewolf-#{version.tr(",", "-")}-macos-#{arch}-package.dmg",
       verified: "gitlab.com/api/v4/projects/44042130/packages/generic/librewolf/"
